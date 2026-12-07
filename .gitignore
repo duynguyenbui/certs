@@ -1,0 +1,64 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Obsidian (track shared vault config; ignore ephemeral machine/session state)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json.bak
+.trash/
+
+# Secrets & Cloud Credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+.aws/
+.azure/
+credentials
+*secret*
+*credentials*.json
+
+# Terraform / OpenTofu
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# AWS SAM / CDK / CloudFormation / Azure Bicep build outputs
+.aws-sam/
+cdk.out/
+*.arm.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node.js / TypeScript
+node_modules/
+dist/
+build/
+.npm/
+
+# Logs
+*.log
